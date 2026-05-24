@@ -1,0 +1,1 @@
+dp[i][w] = max(dp[i - 1][w], dp[i - 1][w - cost] + calories)
